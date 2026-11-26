@@ -1,0 +1,9 @@
+{
+  "name": "suerte-guru-es-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suerte Guru ES Meta landing page (static, Railway)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
